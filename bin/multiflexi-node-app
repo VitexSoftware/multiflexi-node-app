@@ -1,0 +1,2 @@
+#!/bin/sh
+exec node /usr/share/multiflexi-node-app/src/app.js "$@"

@@ -1,0 +1,7 @@
+multiflexi-node-app for Debian
+
+Example MultiFlexi application built with Node.js and Express.
+After installation the app definition is automatically registered with
+multiflexi-cli and removed on purge.
+
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Thu, 12 Jun 2026 00:00:00 +0200

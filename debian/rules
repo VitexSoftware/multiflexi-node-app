@@ -1,0 +1,8 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_install:
+	dh_install
+	jq '.version = "'`dpkg-parsechangelog | sed -n 's/^Version: //p'| sed 's/~.*//'`'"' multiflexi/multiflexi-node-app.multiflexi.app.json | sponge debian/multiflexi-node-app/usr/lib/node-app/multiflexi/multiflexi-node-app.multiflexi.app.json

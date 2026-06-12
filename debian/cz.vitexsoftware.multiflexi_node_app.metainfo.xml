@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="console-application">
+  <id>cz.vitexsoftware.multiflexi_node_app</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>MultiFlexi Node App</name>
+  <summary>Example MultiFlexi application using Node.js and Express</summary>
+  <description>
+    <p>
+      A MultiFlexi example application built with Node.js and Express.
+      It validates app definition files against the MultiFlexi schema
+      and produces a JSON report.
+    </p>
+    <p>
+      The application reads <code>*.app.json</code> files from the
+      <code>multiflexi/</code> directory, validates each one against the
+      upstream MultiFlexi app schema, and writes a machine-readable
+      validation report to the path configured via the
+      <code>REPORT_PATH</code> environment variable.
+      An optional Express HTTP API is also started on the port defined
+      by the <code>PORT</code> environment variable (default: 3000).
+    </p>
+  </description>
+  <provides>
+    <binary>multiflexi-node-app</binary>
+  </provides>
+  <url type="homepage">https://github.com/VitexSoftware/multiflexi-node-app</url>
+  <url type="bugtracker">https://github.com/VitexSoftware/multiflexi-node-app/issues</url>
+  <developer id="cz.vitexsoftware">
+    <name>VitexSoftware</name>
+  </developer>
+  <categories>
+    <category>Development</category>
+    <category>Utility</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+</component>

@@ -1,0 +1,17 @@
+Source: multiflexi-node-app
+Section: javascript
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/VitexSoftware/multiflexi-node-app
+Rules-Requires-Root: no
+
+Package: multiflexi-node-app
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends}, nodejs, npm, multiflexi-cli
+Description: Example MultiFlexi application using Node.js and Express
+ A MultiFlexi example application built with Node.js and Express.
+ It validates app definition files against the MultiFlexi schema
+ and produces a JSON report. Serves also as an HTTP API via Express.

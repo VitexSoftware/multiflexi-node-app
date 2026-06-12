@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/VitexSoftware/php-vitexsoftware-multiflexi-core/refs/heads/main/multiflexi.app.schema.json",
+  "schemaVersion": "3.4.0",
+  "uuid": "ccd78889-2507-4b53-b651-3da1d2d056e2",
+  "name": {
+    "en": "MultiFlexi Node App",
+    "cs": "MultiFlexi Node.js aplikace"
+  },
+  "description": {
+    "en": "Example MultiFlexi application built with Node.js and Express. Validates app definition files against the MultiFlexi schema and produces a JSON report.",
+    "cs": "Ukázková MultiFlexi aplikace postavená na Node.js a Express. Validuje soubory definic aplikací oproti schématu MultiFlexi a generuje JSON report."
+  },
+  "executable": "node",
+  "cmdparams": "src/app.js",
+  "deploy": "npm install",
+  "homepage": "https://github.com/VitexSoftware/multiflexi-node-app",
+  "topics": [
+    "Node.js",
+    "Example",
+    "Validation"
+  ],
+  "events": {
+    "emits": {
+      "report.generated": {
+        "description": "A validation report was generated"
+      }
+    }
+  },
+  "environment": {
+    "PORT": {
+      "type": "integer",
+      "description": {
+        "en": "HTTP port the Express server listens on",
+        "cs": "Port, na kterém Express server naslouchá"
+      },
+      "defval": 3000,
+      "required": false,
+      "category": "Behavior"
+    },
+    "REPORT_PATH": {
+      "type": "string",
+      "description": {
+        "en": "Path where the JSON validation report will be written",
+        "cs": "Cesta, kam bude zapsán JSON report validace"
+      },
+      "defval": "report.json",
+      "required": false,
+      "category": "Output"
+    },
+    "EASE_LOGGER": {
+      "type": "string",
+      "description": {
+        "en": "Write log messages using (e.g. console|syslog)",
+        "cs": "Zapsat log zprávy pomocí (např. console|syslog)"
+      },
+      "defval": "console",
+      "required": false,
+      "category": "Behavior"
+    }
+  },
+  "version": "1.0.0",
+  "multiflexi": "1.7.2"
+}

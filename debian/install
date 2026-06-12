@@ -1,0 +1,5 @@
+bin/multiflexi-node-app /usr/bin/
+src/* /usr/share/multiflexi-node-app/src/
+package.json /usr/share/multiflexi-node-app/
+multiflexi/*.json /usr/lib/node-app/multiflexi/
+debian/cz.vitexsoftware.multiflexi_node_app.metainfo.xml /usr/share/metainfo/
