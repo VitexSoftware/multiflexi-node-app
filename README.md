@@ -1,4 +1,5 @@
 # Multiflexi Node App
+![Packaging: deb](https://img.shields.io/badge/packaging-.deb-red?logo=debian&logoColor=white)
 
 This is a multiflexi example application built using Node.js and Express. It serves as a template for creating flexible and modular applications.
 
